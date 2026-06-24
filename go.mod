@@ -1,10 +1,10 @@
 module github.com/patwie/digitalmusicstand
 
-go 1.19
+go 1.22
 
 require (
 	github.com/akamensky/argparse v1.4.0
-	github.com/go-chi/chi/v5 v5.2.2
+	github.com/go-chi/chi/v5 v5.2.4
 	gopkg.in/yaml.v2 v2.4.0
 )
 
